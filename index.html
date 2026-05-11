@@ -1,0 +1,1154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Língua Viva | Curso de Inglês - Fluência com Método Natural</title>
+    <meta name="description" content="Aprenda inglês com o método natural Língua Viva. Aulas ao vivo, imersão cultural e conversação desde o primeiro dia. Fluência garantida ou seu dinheiro de volta!">
+    <style>
+        :root {
+            --sun: #FFB347;
+            --sun-light: #FFC97A;
+            --coral: #FF6B6B;
+            --coral-dark: #E55A5A;
+            --teal: #00A896;
+            --teal-dark: #02897A;
+            --navy: #1B2A4A;
+            --navy-light: #243456;
+            --cream: #FFF8F0;
+            --white: #FFFFFF;
+            --gray-light: #F5F0EB;
+            --gray-mid: #8B8B8B;
+            --text-dark: #1E1E1E;
+            --text-soft: #4A4A4A;
+            --radius-lg: 24px;
+            --radius-md: 16px;
+            --radius-sm: 12px;
+            --radius-pill: 100px;
+            --shadow-card: 0 4px 24px rgba(27, 42, 74, 0.08);
+            --shadow-btn: 0 8px 28px rgba(255, 107, 107, 0.3);
+            --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+            --font-body: 'Inter', system-ui, sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background: var(--cream);
+            color: var(--text-dark);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1150px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* ============ NAVBAR ============ */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 0.9rem 2rem;
+            background: rgba(255, 248, 240, 0.88);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border-bottom: 1px solid rgba(27, 42, 74, 0.06);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            transition: var(--transition);
+        }
+
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            text-decoration: none;
+            font-family: var(--font-display);
+            font-weight: 800;
+            font-size: 1.5rem;
+            color: var(--navy);
+            letter-spacing: -0.5px;
+        }
+
+        .logo-mark {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, var(--coral) 0%, var(--sun) 100%);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            color: white;
+            box-shadow: 0 4px 14px rgba(255, 107, 107, 0.25);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-soft);
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--coral);
+        }
+
+        .btn-nav {
+            background: var(--coral);
+            color: white !important;
+            padding: 0.6rem 1.5rem;
+            border-radius: var(--radius-pill);
+            font-weight: 700 !important;
+            transition: var(--transition);
+            box-shadow: var(--shadow-btn);
+        }
+
+        .btn-nav:hover {
+            background: var(--coral-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 12px 32px rgba(255, 107, 107, 0.4);
+        }
+
+        /* ============ HERO ============ */
+        .hero {
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 7rem 2rem 3rem;
+            position: relative;
+            overflow: hidden;
+            background:
+                radial-gradient(ellipse 80% 80% at 50% -20%, rgba(255, 179, 71, 0.15) 0%, transparent 60%),
+                radial-gradient(ellipse 60% 60% at 85% 100%, rgba(0, 168, 150, 0.08) 0%, transparent 60%),
+                var(--cream);
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -120px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 800px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(255, 107, 107, 0.06) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: white;
+            border: 1px solid rgba(27, 42, 74, 0.1);
+            color: var(--teal);
+            padding: 0.4rem 1.2rem;
+            border-radius: var(--radius-pill);
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 0.3px;
+            margin-bottom: 1.8rem;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+        }
+
+        .hero h1 {
+            font-family: var(--font-display);
+            font-size: clamp(2.6rem, 5.8vw, 4.2rem);
+            font-weight: 900;
+            line-height: 1.15;
+            letter-spacing: -1.8px;
+            color: var(--navy);
+            margin-bottom: 1.2rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero h1 .gradient-text {
+            background: linear-gradient(135deg, var(--coral) 0%, var(--sun) 80%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-subtitle {
+            font-size: 1.15rem;
+            color: var(--text-soft);
+            max-width: 500px;
+            margin: 0 auto 2.5rem;
+            font-weight: 500;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.9rem 2.2rem;
+            border-radius: var(--radius-pill);
+            font-weight: 700;
+            font-size: 1rem;
+            text-decoration: none;
+            cursor: pointer;
+            transition: var(--transition);
+            border: none;
+            font-family: var(--font-body);
+            letter-spacing: 0.2px;
+        }
+
+        .btn-primary {
+            background: var(--coral);
+            color: white;
+            box-shadow: var(--shadow-btn);
+        }
+
+        .btn-primary:hover {
+            background: var(--coral-dark);
+            transform: translateY(-3px);
+            box-shadow: 0 14px 36px rgba(255, 107, 107, 0.45);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: var(--navy);
+            border: 2px solid rgba(27, 42, 74, 0.12);
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--coral);
+            color: var(--coral);
+            transform: translateY(-3px);
+        }
+
+        .floating-icon {
+            position: absolute;
+            pointer-events: none;
+            font-size: 3rem;
+            opacity: 0.7;
+            animation: float 7s ease-in-out infinite;
+            z-index: 0;
+        }
+        .float-1 {
+            top: 18%;
+            left: 8%;
+            animation-delay: 0s;
+        }
+        .float-2 {
+            top: 70%;
+            right: 8%;
+            animation-delay: 2s;
+            font-size: 2.4rem;
+        }
+        .float-3 {
+            top: 30%;
+            right: 14%;
+            animation-delay: 4s;
+            font-size: 2rem;
+        }
+        @keyframes float {
+            0%,
+            100% {
+                transform: translateY(0px) rotate(0deg);
+            }
+            50% {
+                transform: translateY(-22px) rotate(6deg);
+            }
+        }
+
+        /* ============ SECTIONS ============ */
+        section {
+            padding: 5rem 0;
+        }
+        .section-header {
+            text-align: center;
+            margin-bottom: 3.5rem;
+        }
+        .section-tag {
+            display: inline-block;
+            color: var(--teal);
+            font-weight: 700;
+            font-size: 0.8rem;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 0.6rem;
+            background: rgba(0, 168, 150, 0.08);
+            padding: 0.3rem 1rem;
+            border-radius: var(--radius-pill);
+        }
+        .section-title {
+            font-family: var(--font-display);
+            font-size: clamp(1.9rem, 3.8vw, 2.5rem);
+            font-weight: 900;
+            letter-spacing: -1px;
+            color: var(--navy);
+            margin-bottom: 0.6rem;
+        }
+        .section-subtitle {
+            color: var(--text-soft);
+            max-width: 500px;
+            margin: 0 auto;
+            font-size: 1rem;
+        }
+
+        /* ============ BENEFITS ============ */
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 1.8rem;
+        }
+        .benefit-card {
+            background: white;
+            border-radius: var(--radius-lg);
+            padding: 2rem 1.8rem;
+            text-align: center;
+            transition: var(--transition);
+            border: 1px solid rgba(27, 42, 74, 0.06);
+            box-shadow: var(--shadow-card);
+        }
+        .benefit-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 32px rgba(27, 42, 74, 0.1);
+            border-color: rgba(0, 168, 150, 0.2);
+        }
+        .benefit-icon-wrap {
+            width: 60px;
+            height: 60px;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.2rem;
+            font-size: 1.8rem;
+        }
+        .bg-sun {
+            background: rgba(255, 179, 71, 0.15);
+        }
+        .bg-coral {
+            background: rgba(255, 107, 107, 0.12);
+        }
+        .bg-teal {
+            background: rgba(0, 168, 150, 0.12);
+        }
+        .bg-navy {
+            background: rgba(27, 42, 74, 0.06);
+        }
+        .benefit-card h3 {
+            font-family: var(--font-display);
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+            color: var(--navy);
+        }
+        .benefit-card p {
+            color: var(--text-soft);
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        /* ============ METHOD ============ */
+        #metodo {
+            background: white;
+            border-top: 1px solid rgba(27, 42, 74, 0.05);
+            border-bottom: 1px solid rgba(27, 42, 74, 0.05);
+        }
+        .method-steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            text-align: center;
+        }
+        .step-card .step-num {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--coral), var(--sun));
+            color: white;
+            font-weight: 900;
+            font-size: 1.3rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            box-shadow: 0 6px 20px rgba(255, 107, 107, 0.3);
+        }
+        .step-card h4 {
+            font-family: var(--font-display);
+            font-weight: 800;
+            color: var(--navy);
+            margin-bottom: 0.3rem;
+        }
+        .step-card p {
+            color: var(--text-soft);
+            font-size: 0.9rem;
+        }
+
+        /* ============ MODULES ============ */
+        #modulos {
+            background: var(--cream);
+        }
+        .modules-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+        .module-card {
+            background: white;
+            border-radius: var(--radius-lg);
+            padding: 1.8rem;
+            display: flex;
+            gap: 1.2rem;
+            align-items: flex-start;
+            border: 1px solid rgba(27, 42, 74, 0.05);
+            box-shadow: var(--shadow-card);
+            transition: var(--transition);
+        }
+        .module-card:hover {
+            transform: translateY(-4px);
+            border-color: rgba(0, 168, 150, 0.25);
+        }
+        .module-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 14px;
+            background: rgba(0, 168, 150, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+        .module-info h4 {
+            font-family: var(--font-display);
+            font-weight: 800;
+            color: var(--navy);
+            margin-bottom: 0.2rem;
+        }
+        .module-info p {
+            color: var(--text-soft);
+            font-size: 0.85rem;
+        }
+
+        /* ============ PRICING ============ */
+        #precos {
+            background: white;
+        }
+        .pricing-cards {
+            display: flex;
+            justify-content: center;
+            gap: 1.8rem;
+            flex-wrap: wrap;
+        }
+        .price-card {
+            background: white;
+            border: 2px solid rgba(27, 42, 74, 0.08);
+            border-radius: var(--radius-lg);
+            padding: 2.5rem 2rem;
+            width: 300px;
+            transition: var(--transition);
+            text-align: center;
+            box-shadow: var(--shadow-card);
+            position: relative;
+        }
+        .price-card.featured {
+            border-color: var(--coral);
+            box-shadow: 0 8px 40px rgba(255, 107, 107, 0.12);
+            transform: scale(1.03);
+        }
+        .popular-badge {
+            position: absolute;
+            top: -14px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--coral);
+            color: white;
+            padding: 0.3rem 1.2rem;
+            border-radius: var(--radius-pill);
+            font-weight: 700;
+            font-size: 0.75rem;
+            letter-spacing: 0.5px;
+        }
+        .price-card h3 {
+            font-family: var(--font-display);
+            font-weight: 800;
+            color: var(--navy);
+            margin-bottom: 0.8rem;
+        }
+        .price-amount {
+            font-family: var(--font-display);
+            font-size: 2.6rem;
+            font-weight: 900;
+            color: var(--navy);
+            margin: 0.8rem 0;
+        }
+        .price-amount span {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--text-soft);
+        }
+        .price-features {
+            list-style: none;
+            text-align: left;
+            margin: 1.5rem 0;
+            color: var(--text-soft);
+            font-size: 0.9rem;
+        }
+        .price-features li {
+            margin-bottom: 0.7rem;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+        .price-features li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--teal);
+            font-weight: 800;
+        }
+        .btn-price {
+            width: 100%;
+            padding: 0.85rem;
+            border-radius: var(--radius-pill);
+            font-weight: 700;
+            font-size: 0.95rem;
+            cursor: pointer;
+            border: none;
+            font-family: var(--font-body);
+            transition: var(--transition);
+        }
+        .btn-price-outline {
+            background: white;
+            color: var(--coral);
+            border: 2px solid var(--coral);
+        }
+        .btn-price-outline:hover {
+            background: rgba(255, 107, 107, 0.05);
+        }
+        .btn-price-solid {
+            background: var(--coral);
+            color: white;
+            box-shadow: var(--shadow-btn);
+        }
+        .btn-price-solid:hover {
+            background: var(--coral-dark);
+        }
+
+        /* ============ TESTIMONIALS ============ */
+        #depoimentos {
+            background: var(--cream);
+        }
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.8rem;
+        }
+        .testimonial-card {
+            background: white;
+            border-radius: var(--radius-lg);
+            padding: 2rem;
+            border: 1px solid rgba(27, 42, 74, 0.05);
+            box-shadow: var(--shadow-card);
+        }
+        .stars {
+            color: var(--sun);
+            font-size: 1.1rem;
+            margin-bottom: 0.8rem;
+        }
+        .testimonial-text {
+            font-style: italic;
+            color: var(--text-soft);
+            margin-bottom: 1.5rem;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+        .author-avatar {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            color: white;
+            font-size: 0.9rem;
+        }
+        .avatar-1 {
+            background: linear-gradient(135deg, #FF6B6B, #FFB347);
+        }
+        .avatar-2 {
+            background: linear-gradient(135deg, #00A896, #02897A);
+        }
+        .avatar-3 {
+            background: linear-gradient(135deg, #1B2A4A, #243456);
+        }
+        .author-info strong {
+            display: block;
+            font-size: 0.9rem;
+            color: var(--navy);
+        }
+        .author-info span {
+            font-size: 0.78rem;
+            color: var(--gray-mid);
+        }
+
+        /* ============ GUARANTEE ============ */
+        #garantia {
+            background: white;
+            text-align: center;
+        }
+        .guarantee-box {
+            max-width: 600px;
+            margin: 0 auto;
+            background: rgba(0, 168, 150, 0.04);
+            border: 2px solid rgba(0, 168, 150, 0.2);
+            border-radius: var(--radius-lg);
+            padding: 2.5rem 2rem;
+        }
+        .guarantee-icon {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+        }
+        .guarantee-box h3 {
+            font-family: var(--font-display);
+            font-weight: 800;
+            color: var(--navy);
+            margin-bottom: 0.5rem;
+        }
+        .guarantee-box p {
+            color: var(--text-soft);
+        }
+
+        /* ============ FAQ ============ */
+        #faq {
+            background: var(--cream);
+        }
+        .faq-list {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        .faq-item {
+            background: white;
+            border-radius: var(--radius-md);
+            padding: 1.3rem 1.8rem;
+            margin-bottom: 0.8rem;
+            border: 1px solid rgba(27, 42, 74, 0.06);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .faq-item:hover {
+            border-color: rgba(0, 168, 150, 0.3);
+        }
+        .faq-question {
+            font-weight: 700;
+            font-size: 1rem;
+            color: var(--navy);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .faq-toggle {
+            font-size: 1.3rem;
+            color: var(--teal);
+            transition: transform 0.3s;
+        }
+        .faq-item.active .faq-toggle {
+            transform: rotate(45deg);
+            color: var(--coral);
+        }
+        .faq-answer {
+            color: var(--text-soft);
+            margin-top: 0.8rem;
+            display: none;
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+        .faq-item.active .faq-answer {
+            display: block;
+        }
+
+        /* ============ CTA FINAL ============ */
+        .cta-final {
+            text-align: center;
+            padding: 5rem 2rem;
+            background: linear-gradient(160deg, var(--navy) 0%, #0F1B33 100%);
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+        .cta-final::before {
+            content: '';
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(255, 179, 71, 0.1) 0%, transparent 70%);
+            top: -100px;
+            left: -100px;
+            border-radius: 50%;
+        }
+        .cta-final h2 {
+            font-family: var(--font-display);
+            font-size: 2.4rem;
+            font-weight: 900;
+            letter-spacing: -1px;
+            margin-bottom: 1rem;
+            position: relative;
+        }
+        .cta-final p {
+            color: rgba(255, 255, 255, 0.75);
+            margin-bottom: 2rem;
+            position: relative;
+        }
+        .btn-cta-large {
+            background: var(--sun);
+            color: var(--navy);
+            padding: 1rem 2.8rem;
+            border-radius: var(--radius-pill);
+            font-weight: 800;
+            font-size: 1.1rem;
+            text-decoration: none;
+            display: inline-block;
+            transition: var(--transition);
+            box-shadow: 0 8px 30px rgba(255, 179, 71, 0.35);
+            position: relative;
+        }
+        .btn-cta-large:hover {
+            background: #FFC97A;
+            transform: translateY(-3px);
+            box-shadow: 0 14px 40px rgba(255, 179, 71, 0.5);
+        }
+
+        /* ============ FOOTER ============ */
+        footer {
+            background: var(--navy);
+            color: rgba(255, 255, 255, 0.6);
+            padding: 2rem;
+            text-align: center;
+            font-size: 0.85rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+        }
+        footer .footer-logo {
+            font-family: var(--font-display);
+            font-weight: 800;
+            color: white;
+            font-size: 1.1rem;
+            margin-bottom: 0.3rem;
+        }
+
+        /* ============ RESPONSIVE ============ */
+        @media (max-width: 768px) {
+            .navbar {
+                padding: 0.7rem 1.2rem;
+            }
+            .nav-links {
+                gap: 1.2rem;
+                font-size: 0.85rem;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .hero-subtitle {
+                font-size: 1rem;
+            }
+            .pricing-cards {
+                flex-direction: column;
+                align-items: center;
+            }
+            .price-card {
+                width: 100%;
+                max-width: 340px;
+            }
+            .price-card.featured {
+                transform: none;
+            }
+            .modules-grid {
+                grid-template-columns: 1fr;
+            }
+            .floating-icon {
+                display: none;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .nav-links {
+                gap: 0.8rem;
+                font-size: 0.78rem;
+            }
+            .btn-nav {
+                padding: 0.5rem 1rem;
+            }
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            .btn {
+                width: 100%;
+                text-align: center;
+            }
+        }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ==================== NAVBAR ==================== -->
+    <nav class="navbar">
+        <a href="#" class="nav-logo">
+            <div class="logo-mark">🌐</div>
+            Língua Viva
+        </a>
+        <ul class="nav-links">
+            <li><a href="#metodo">Método</a></li>
+            <li><a href="#modulos">Conteúdo</a></li>
+            <li><a href="#precos">Preços</a></li>
+            <li><a href="#precos" class="btn-nav">Inscreva-se</a></li>
+        </ul>
+    </nav>
+
+    <!-- ==================== HERO ==================== -->
+    <section class="hero">
+        <span class="floating-icon float-1">💬</span>
+        <span class="floating-icon float-2">🎧</span>
+        <span class="floating-icon float-3">📚</span>
+        <div style="position:relative; z-index:1;">
+            <span class="hero-badge">🌟 Mais de 8.000 alunos formados</span>
+            <h1>Aprenda inglês <span class="gradient-text">de verdade</span> com o método natural</h1>
+            <p class="hero-subtitle">Conversação desde o primeiro dia, imersão cultural e professores apaixonados. Fluência garantida ou seu dinheiro de volta.</p>
+            <div class="hero-buttons">
+                <a href="#precos" class="btn btn-primary">Começar agora</a>
+                <a href="#metodo" class="btn btn-secondary">Como funciona</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== BENEFÍCIOS ==================== -->
+    <section>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Diferenciais</span>
+                <h2 class="section-title">Por que o Língua Viva é diferente?</h2>
+                <p class="section-subtitle">Unimos neurociência, cultura e tecnologia para um aprendizado acelerado e prazeroso.</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon-wrap bg-coral">🗣️</div>
+                    <h3>Fale desde o dia 1</h3>
+                    <p>Método comunicativo: você conversa em inglês já na primeira aula, sem medo de errar.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon-wrap bg-teal">🧠</div>
+                    <h3>Aprendizado acelerado</h3>
+                    <p>Técnicas de spaced repetition e storytelling que fixam o conteúdo na memória de longo prazo.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon-wrap bg-sun">🌍</div>
+                    <h3>Imersão cultural</h3>
+                    <p>Aulas temáticas com músicas, filmes e situações reais de viagem e trabalho.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon-wrap bg-navy">📱</div>
+                    <h3>Plataforma completa</h3>
+                    <p>App exclusivo com exercícios, áudios, jogos e aulas ao vivo em qualquer dispositivo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== MÉTODO ==================== -->
+    <section id="metodo">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">O Método</span>
+                <h2 class="section-title">Três passos para a fluência</h2>
+                <p class="section-subtitle">Um processo simples, mas poderoso, baseado em como aprendemos nossa língua materna.</p>
+            </div>
+            <div class="method-steps">
+                <div class="step-card">
+                    <div class="step-num">1</div>
+                    <h4>Exposição</h4>
+                    <p>Você é exposto ao idioma com áudios e vídeos autênticos, criando familiaridade natural.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-num">2</div>
+                    <h4>Prática</h4>
+                    <p>Aulas ao vivo em grupos pequenos, com foco total em conversação e correção personalizada.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-num">3</div>
+                    <h4>Consolidação</h4>
+                    <p>Exercícios inteligentes no app reforçam o aprendizado e garantem retenção permanente.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== MÓDULOS ==================== -->
+    <section id="modulos">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Conteúdo do curso</span>
+                <h2 class="section-title">O que você vai dominar</h2>
+                <p class="section-subtitle">Seis módulos progressivos que cobrem do básico à fluência avançada.</p>
+            </div>
+            <div class="modules-grid">
+                <div class="module-card">
+                    <div class="module-icon">🔤</div>
+                    <div class="module-info">
+                        <h4>Módulo 1 — Fundamentos</h4>
+                        <p>Pronúncia, alfabeto, saudações e primeiras frases. Você sai falando desde a primeira semana.</p>
+                    </div>
+                </div>
+                <div class="module-card">
+                    <div class="module-icon">☕</div>
+                    <div class="module-info">
+                        <h4>Módulo 2 — Cotidiano</h4>
+                        <p>Diálogos em restaurantes, aeroportos, compras e situações sociais do dia a dia.</p>
+                    </div>
+                </div>
+                <div class="module-card">
+                    <div class="module-icon">💼</div>
+                    <div class="module-info">
+                        <h4>Módulo 3 — Negócios</h4>
+                        <p>Inglês corporativo: e-mails, reuniões, apresentações e vocabulário profissional.</p>
+                    </div>
+                </div>
+                <div class="module-card">
+                    <div class="module-icon">📝</div>
+                    <div class="module-info">
+                        <h4>Módulo 4 — Gramática</h4>
+                        <p>Estruturas essenciais apresentadas de forma intuitiva, sem decoreba entediante.</p>
+                    </div>
+                </div>
+                <div class="module-card">
+                    <div class="module-icon">🎬</div>
+                    <div class="module-info">
+                        <h4>Módulo 5 — Cultura</h4>
+                        <p>Filmes, séries, podcasts e músicas analisados em detalhe para compreensão real.</p>
+                    </div>
+                </div>
+                <div class="module-card">
+                    <div class="module-icon">🏆</div>
+                    <div class="module-info">
+                        <h4>Módulo 6 — Fluência</h4>
+                        <p>Debates, apresentações e preparação para certificações internacionais (TOEFL/IELTS).</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PREÇOS ==================== -->
+    <section id="precos">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Planos</span>
+                <h2 class="section-title">Invista no seu inglês</h2>
+                <p class="section-subtitle">Escolha o plano ideal para você. Acesso imediato após a confirmação.</p>
+            </div>
+            <div class="pricing-cards">
+                <div class="price-card">
+                    <h3>Essencial</h3>
+                    <div class="price-amount">R$97<span>/mês</span></div>
+                    <ul class="price-features">
+                        <li>Aulas ao vivo (3x/semana)</li>
+                        <li>Material didático digital</li>
+                        <li>App com exercícios</li>
+                        <li>Grupo de conversação</li>
+                    </ul>
+                    <button class="btn-price btn-price-outline" onclick="scrollToCheckout('Essencial')">Assinar Essencial</button>
+                </div>
+                <div class="price-card featured">
+                    <span class="popular-badge">Mais popular</span>
+                    <h3>Premium</h3>
+                    <div class="price-amount">R$197<span>/mês</span></div>
+                    <ul class="price-features">
+                        <li>Aulas ao vivo ilimitadas</li>
+                        <li>Mentoria individual semanal</li>
+                        <li>Preparação para TOEFL/IELTS</li>
+                        <li>Certificado internacional</li>
+                        <li>Acesso vitalício às gravações</li>
+                    </ul>
+                    <button class="btn-price btn-price-solid" onclick="scrollToCheckout('Premium')">Assinar Premium</button>
+                </div>
+                <div class="price-card">
+                    <h3>Anual</h3>
+                    <div class="price-amount">R$1.497<span>/ano</span></div>
+                    <p style="color:var(--teal);font-weight:700;">Economize 35%</p>
+                    <ul class="price-features">
+                        <li>Tudo do plano Premium</li>
+                        <li>Curso de imersão bônus</li>
+                        <li>2 sessões de coaching</li>
+                    </ul>
+                    <button class="btn-price btn-price-outline" onclick="scrollToCheckout('Anual')">Assinar Anual</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== DEPOIMENTOS ==================== -->
+    <section id="depoimentos">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Alunos Língua Viva</span>
+                <h2 class="section-title">Histórias reais de transformação</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Em 4 meses consegui passar na entrevista de emprego em inglês e hoje trabalho remoto para uma empresa nos EUA. O Língua Viva mudou minha vida!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar avatar-1">CM</div>
+                        <div class="author-info">
+                            <strong>Carla Mendes</strong>
+                            <span>Desenvolvedora Sênior</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Sempre tive vergonha de falar inglês. As aulas em grupo pequeno me deram confiança. Hoje viajo sozinha e me comunico super bem!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar avatar-2">JA</div>
+                        <div class="author-info">
+                            <strong>Juliana Alves</strong>
+                            <span>Designer Gráfica</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"A metodologia é realmente diferente. Aprendi muito mais em 6 meses do que em anos de cursinho tradicional. Recomendo para todo mundo!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar avatar-3">RL</div>
+                        <div class="author-info">
+                            <strong>Rafael Lima</strong>
+                            <span>Estudante de Medicina</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== GARANTIA ==================== -->
+    <section id="garantia">
+        <div class="container">
+            <div class="guarantee-box">
+                <div class="guarantee-icon">🛡️</div>
+                <h3>Garantia de 30 dias</h3>
+                <p>Se em 30 dias você não sentir evolução real no seu inglês, devolvemos 100% do seu dinheiro. Sem perguntas, sem burocracia.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FAQ ==================== -->
+    <section id="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Dúvidas</span>
+                <h2 class="section-title">Perguntas frequentes</h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item" onclick="toggleFaq(this)">
+                    <div class="faq-question">Preciso ter algum conhecimento prévio de inglês? <span class="faq-toggle">+</span></div>
+                    <div class="faq-answer">Não! O curso é estruturado do zero absoluto ao avançado. Você pode começar mesmo sem nunca ter estudado inglês na vida.</div>
+                </div>
+                <div class="faq-item" onclick="toggleFaq(this)">
+                    <div class="faq-question">Como funcionam as aulas ao vivo? <span class="faq-toggle">+</span></div>
+                    <div class="faq-answer">As aulas acontecem na nossa plataforma exclusiva, com áudio e vídeo. Você escolhe os horários que melhor se encaixam na sua rotina. As turmas têm no máximo 8 alunos para garantir atenção individual.</div>
+                </div>
+                <div class="faq-item" onclick="toggleFaq(this)">
+                    <div class="faq-question">Quanto tempo leva para ficar fluente? <span class="faq-toggle">+</span></div>
+                    <div class="faq-answer">Com dedicação de 30 minutos por dia + 2 aulas por semana, a maioria dos alunos atinge fluência conversacional em 6 a 8 meses. Mas você já sente evolução significativa nos primeiros 30 dias!</div>
+                </div>
+                <div class="faq-item" onclick="toggleFaq(this)">
+                    <div class="faq-question">O certificado é reconhecido internacionalmente? <span class="faq-toggle">+</span></div>
+                    <div class="faq-answer">Sim! Nosso certificado é reconhecido em mais de 40 países e pode ser usado para comprovar proficiência em processos seletivos e programas de intercâmbio.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CTA FINAL ==================== -->
+    <div class="cta-final">
+        <h2>Pronto para destravar seu inglês?</h2>
+        <p>Junte-se a mais de 8.000 alunos que já transformaram suas vidas com o Língua Viva.</p>
+        <a href="#precos" class="btn-cta-large">Quero começar agora 🚀</a>
+    </div>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer>
+        <div class="footer-logo">🌐 Língua Viva</div>
+        <p>&copy; 2025 Língua Viva. Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- ==================== SCRIPTS ==================== -->
+    <script>
+        function toggleFaq(element) {
+            element.classList.toggle('active');
+            // Fecha os outros FAQs
+            const allFaqs = document.querySelectorAll('.faq-item');
+            allFaqs.forEach(item => {
+                if (item !== element && item.classList.contains('active')) {
+                    item.classList.remove('active');
+                }
+            });
+        }
+
+        function scrollToCheckout(plano) {
+            alert(`Você selecionou o plano ${plano}. Em um site real, isso levaria para a página de checkout.`);
+            // Aqui entraria a lógica de redirecionamento para checkout
+        }
+
+        // Navbar scroll suave
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const href = this.getAttribute('href');
+                if (href === '#') return;
+                e.preventDefault();
+                const target = document.querySelector(href);
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
